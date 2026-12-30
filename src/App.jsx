@@ -1,5 +1,6 @@
 
 import {
+  Code2,
   Code2 as Github,
   BriefcaseBusiness as Linkedin,
   Mail,
@@ -11,8 +12,6 @@ import {
   X,
   ExternalLink,
 } from "lucide-react";
-import { useState } from "react";
-import "./App.css";
 
 const skills = [
   "Java",
