@@ -30,38 +30,40 @@ const skills = [
   "Data Structures",
 ];
 
+
 const projects = [
   {
     number: "01",
     name: "DPD Agro Fresh",
-    category: "Business Web Application",
+    category: "Full-Stack Business Website",
     description:
-      "A web platform developed for an agricultural business to showcase products and support customer enquiries.",
-    tech: ["React", "JavaScript", "CSS"],
+      "Working on a business website for an agricultural export business to present products, services and company information, with backend services, REST APIs and data management.",
+    tech: ["Java", "Spring Boot", "SQL", "HTML", "CSS", "JavaScript"],
     link: "https://dpd-agro-fresh.vercel.app/",
-    status: "Live Website",
+    status: "In Progress",
   },
   {
     number: "02",
-    name: "CareerHub AI",
-    category: "Career Development Platform",
+    name: "Animal Disease Prediction Website",
+    category: "Machine Learning Web Application",
     description:
-      "A planned career platform focused on helping students explore career paths, roadmaps and opportunities.",
-    tech: ["React", "Node.js", "MongoDB"],
+      "Developed a web-based application that uses user-provided symptoms and input data to generate animal disease predictions.",
+    tech: ["Python", "Machine Learning", "HTML", "CSS", "JavaScript"],
     link: "https://github.com/SandipGaikwad141",
-    status: "In Development",
+    status: "Developed",
   },
   {
     number: "03",
-    name: "JalRakshak WebGIS",
-    category: "Smart India Hackathon 2025",
+    name: "JalRakshak",
+    category: "Intelligent Rainwater Harvesting Planner",
     description:
-      "A rainwater harvesting planning concept using WebGIS to support location-based water resource planning.",
-    tech: ["WebGIS", "JavaScript", "Maps"],
+      "Academic project focused on using WebGIS technology to support rainwater-harvesting planning and water-resource management.",
+    tech: ["WebGIS"],
     link: "https://github.com/SandipGaikwad141",
-    status: "Project",
+    status: "Academic Project",
   },
 ];
+
 
 function App() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -81,10 +83,7 @@ function App() {
     <div className="portfolio">
       {/* Navigation */}
       <header className="navbar">
-        <a href="#home" className="brand" onClick={closeMenu}>
-          Sandip<span>.</span>
-        </a>
-
+        
         <button
           className="menu-toggle"
           onClick={() => setMenuOpen(!menuOpen)}
