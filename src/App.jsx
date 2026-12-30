@@ -13,6 +13,8 @@ import {
   ExternalLink,
 } from "lucide-react";
 
+import { useState } from "react";
+import "./App.css";
 const skills = [
   "Java",
   "JavaScript",
